@@ -1,4 +1,4 @@
-# Shaima Jamal 👩‍💻
+# Shaima Jamal 👩🏽‍💻
 
  Full-Stack Developer | React & Node.js | Building scalable and interactive web applications  
 
