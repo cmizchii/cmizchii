@@ -30,4 +30,4 @@ I’m a full-stack developer focused on creating modern, responsive, and user-fr
 ---
 
 ### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/shaima-jamal-ba7a121ba/) | [Email](mailto:shima@example.com)
+[LinkedIn](https://www.linkedin.com/in/shaimaajamal/) | [Email](mailto:shimaa.j.nur@gmail.com)
